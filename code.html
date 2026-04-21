@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-error-container": "#93000a",
+                    "outline-variant": "#ddc0ba",
+                    "tertiary-fixed-dim": "#ffb595",
+                    "tertiary-container": "#ca5000",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary": "#ffffff",
+                    "surface-bright": "#fcf9f8",
+                    "on-primary-fixed": "#3d0700",
+                    "background": "#fcf9f8",
+                    "surface-container": "#f0eded",
+                    "inverse-on-surface": "#f3f0f0",
+                    "tertiary-fixed": "#ffdbcd",
+                    "on-surface": "#1b1c1c",
+                    "error": "#ba1a1a",
+                    "on-error": "#ffffff",
+                    "surface-tint": "#a03f29",
+                    "on-secondary-container": "#715000",
+                    "on-secondary-fixed-variant": "#5d4200",
+                    "secondary-container": "#fdc34d",
+                    "on-background": "#1b1c1c",
+                    "secondary": "#7b5800",
+                    "surface": "#fcf9f8",
+                    "primary-fixed-dim": "#ffb4a3",
+                    "primary-fixed": "#ffdad2",
+                    "error-container": "#ffdad6",
+                    "surface-dim": "#dcd9d9",
+                    "surface-container-highest": "#e4e2e1",
+                    "on-surface-variant": "#56423d",
+                    "inverse-surface": "#303030",
+                    "on-tertiary-fixed": "#351000",
+                    "primary-container": "#c0573e",
+                    "on-primary": "#ffffff",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container-low": "#f6f3f2",
+                    "secondary-fixed-dim": "#f7bd48",
+                    "tertiary": "#a23f00",
+                    "primary": "#a03f28",
+                    "on-secondary-fixed": "#271900",
+                    "outline": "#8a726c",
+                    "on-tertiary-fixed-variant": "#7c2e00",
+                    "surface-variant": "#e4e2e1",
+                    "on-primary-fixed-variant": "#812914",
+                    "on-secondary": "#ffffff",
+                    "on-primary-container": "#120100",
+                    "on-tertiary-container": "#ffffff",
+                    "secondary-fixed": "#ffdea6",
+                    "inverse-primary": "#ffb4a3"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Newsreader", "serif"],
+                    "body": ["Manrope", "sans-serif"],
+                    "label": ["Manrope", "sans-serif"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Manrope', sans-serif; }
+        h1, h2, h3, h4 { font-family: 'Newsreader', serif; }
+    </style>
+</head>
+<body class="bg-background text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-[#fcf9f8]/80 dark:bg-[#1b1c1c]/80 backdrop-blur-xl font-['Newsreader'] tracking-tight">
+<nav class="flex justify-between items-center w-full px-8 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-serif text-[#1b1c1c] dark:text-[#fcf9f8]">The Archive</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-[#1b1c1c] dark:text-[#e4e2e1] font-medium hover:text-[#7b5800] transition-colors duration-300" href="#">Books</a>
+<a class="text-[#a03f28] dark:text-[#c0573e] font-bold border-b-2 border-[#a03f28] pb-1 hover:text-[#7b5800] transition-colors duration-300" href="#">Consulting</a>
+<a class="text-[#1b1c1c] dark:text-[#e4e2e1] font-medium hover:text-[#7b5800] transition-colors duration-300" href="#">Essays</a>
+<a class="text-[#1b1c1c] dark:text-[#e4e2e1] font-medium hover:text-[#7b5800] transition-colors duration-300" href="#">About</a>
+</div>
+<div class="flex gap-4">
+<button class="px-5 py-2 text-primary font-bold hover:opacity-70 transition-all">Consulting Inquiry</button>
+<button class="px-5 py-2 bg-primary text-on-primary rounded-lg font-bold hover:bg-primary-container transition-all">Shop Collection</button>
+</div>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-8 py-24 max-w-7xl mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 z-10">
+<span class="inline-block px-3 py-1 mb-6 rounded-full bg-secondary-fixed text-on-secondary-fixed text-xs font-bold tracking-widest uppercase">The 2024 Collection</span>
+<h1 class="text-6xl md:text-8xl font-headline font-light tracking-tight leading-tight text-on-surface mb-8">
+                        Preserving <span class="italic text-primary">Thought</span> in the Digital Age.
+                    </h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-body leading-relaxed max-w-xl mb-10">
+                        A curated archive of strategic wisdom, philosophical inquiry, and modern consultancy for the intentional intellectual.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-6">
+<button class="px-8 py-4 bg-primary text-on-primary rounded-lg text-lg font-bold shadow-lg shadow-primary/20 hover:scale-[1.02] transition-transform">
+                            Explore the Library
+                        </button>
+<button class="px-8 py-4 border-2 border-outline-variant text-on-surface rounded-lg text-lg font-bold hover:bg-surface-container-low transition-colors">
+                            View Consulting Packages
+                        </button>
+</div>
+</div>
+<div class="lg:col-span-5 relative">
+<div class="aspect-[4/5] rounded-xl overflow-hidden shadow-2xl transform lg:rotate-3">
+<img class="w-full h-full object-cover" data-alt="Stately wooden bookshelf filled with vintage leather-bound books in a sun-drenched library with warm dust motes floating in light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-Sv2gX6lq1BJ0D5ouBb-upmNfYucL1mvTzie954gfYlLGdLKhgNsLOX5t0_iL9aLh63b-_GOUspSa_OAbEAemiH6rPfVLtMmxTAddYrsVsVOFPzEWNqDx9dSdzf9ec3P9DXUNeBitRAmsJn78DZYeCgIAaA2h63MXEeJ2ZGNMbD2M4SjKz57AGhA10yO50-SEtdQxZTy65sOFhgO19qg80Kx4kt9cTOI-O-q7HehJg99ohWHxA-c7OFxiLkraTQ0zrb_sFieO-lYW"/>
+</div>
+<div class="absolute -bottom-10 -left-10 w-48 h-48 bg-secondary-container/30 rounded-full blur-3xl -z-10"></div>
+</div>
+</div>
+</section>
+<!-- Featured Books (Bento Grid Style) -->
+<section class="bg-surface-container-low py-24 px-8">
+<div class="max-w-7xl mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div class="max-w-2xl">
+<h2 class="text-4xl md:text-5xl font-headline mb-4">The Printed Word</h2>
+<p class="text-lg text-on-surface-variant">Timeless insights bound in high-quality cloth and ink. Each volume is a deep dive into the architectures of meaning.</p>
+</div>
+<a class="hidden md:flex items-center gap-2 text-primary font-bold group" href="#">
+                        View all volumes 
+                        <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Book Card 1 -->
+<div class="bg-surface group cursor-pointer overflow-hidden rounded-xl transition-all hover:shadow-xl border border-transparent hover:border-outline-variant/30">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Minimalist book cover titled 'The Silent Architect' on a textured paper background, elegant typography, warm neutral tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAUtI5u32TDwxWuzLvSXovfbxtANe4JiAJ-FYUXrwcPlANyoCoRgy9dq7ih4onnjaphG3Oa4vu_CQ4a1gvj62VkVJs-vrrt-OYNjxM37W1q6emdeXLqj44VD4Qr512BQbvaO-_wnkGUjr8JQ8QlkgkuBvp2U1lfOL625tvfXKbfRLAzTsFZuQMPaVfPs0BXKiM0Gmhfo1En4qY5RfvStPxRYI7kAQmjEcyRD2Dssl-oK8XxALRrXUxiEjCSCdmH0_YmTn7_cNgRV9IU"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<span class="text-xs font-bold text-secondary tracking-widest uppercase">Philosophy</span>
+<span class="text-on-surface-variant font-serif italic">$34.00</span>
+</div>
+<h3 class="text-2xl font-headline mb-3">The Silent Architect</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">An exploration of the invisible structures that define our decision-making and creative output.</p>
+<button class="w-full py-3 bg-surface-container-highest text-on-surface font-bold rounded hover:bg-primary hover:text-on-primary transition-colors">Buy Now</button>
+</div>
+</div>
+<!-- Book Card 2 -->
+<div class="bg-surface group cursor-pointer overflow-hidden rounded-xl transition-all hover:shadow-xl border border-transparent hover:border-outline-variant/30 lg:mt-12">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Modern dark book cover with gold foil accents leaning against a concrete wall, moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBACFxjoJwlmlEA-I5DcFDb9ODMzOhnZ7L5kTXDm_e6GxoYLXdGspisBRA9AtTdoZlgCRdJi5Hq9YuyLMCdeJZHoi8JSiFugoAKvyVI1QdxnMfDtYPXaF2aLeXaT98N4b9RKNZ95aa7adiCoetQKT01LyWLDeVE66tFrgxsOIjs7qjFTBti-OPBqVuBhVsEPUR8sY0vU8cwanEZkjd6IZDXuCIhYCN-fax5x_px3QJFSYCOGzY2PcEBVYxhZysDg36zz6irO0KADU7A"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<span class="text-xs font-bold text-secondary tracking-widest uppercase">Strategy</span>
+<span class="text-on-surface-variant font-serif italic">$42.00</span>
+</div>
+<h3 class="text-2xl font-headline mb-3">Edges of Reason</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">Navigating complexity in high-stakes environments using the principles of classical logic.</p>
+<button class="w-full py-3 bg-surface-container-highest text-on-surface font-bold rounded hover:bg-primary hover:text-on-primary transition-colors">Buy Now</button>
+</div>
+</div>
+<!-- Book Card 3 -->
+<div class="bg-surface group cursor-pointer overflow-hidden rounded-xl transition-all hover:shadow-xl border border-transparent hover:border-outline-variant/30">
+<div class="aspect-[3/4] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Closed hardcover book with a fabric texture and a single dried flower placed on top, soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCm85nUNXq7etN94DWVWoytBz1yBOcVtCaT2pi8BAyyBs7XVwTdsjxGCys1QluB9t37rPDOiXY79NBHNIKDEXzJb6SrRtHAqD2gpKTYW8nrUiIQ2o69EfqKrHUGFECRvsh7mbzQcsEpl3-VaoX0ohNfySZIfV8yB2RbMmrsRILAGGXXzNTNmbZhrzcTjX5dUmCVp7UtatjUtTXYYF_fJGWrhASpe9Dc_rLucSyQ3yJ_vI5UrNyhFWGDUxXSD0f-qsOSEx8X0sCguHxf"/>
+</div>
+<div class="p-8">
+<div class="flex justify-between items-start mb-4">
+<span class="text-xs font-bold text-secondary tracking-widest uppercase">Memoir</span>
+<span class="text-on-surface-variant font-serif italic">$28.00</span>
+</div>
+<h3 class="text-2xl font-headline mb-3">A Quiet Rebellion</h3>
+<p class="text-on-surface-variant text-sm mb-6 line-clamp-3">A collection of essays on maintaining intellectual autonomy in a hyper-connected world.</p>
+<button class="w-full py-3 bg-surface-container-highest text-on-surface font-bold rounded hover:bg-primary hover:text-on-primary transition-colors">Buy Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Consulting Services -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-start">
+<div class="lg:col-span-4 sticky top-32">
+<h2 class="text-5xl font-headline leading-tight mb-6">Strategic <span class="italic">Consultancy</span></h2>
+<p class="text-lg text-on-surface-variant mb-8 leading-relaxed">
+                        Beyond the books, I work with a select number of thinkers and organizations to sharpen their vision and refine their operational philosophy.
+                    </p>
+<div class="space-y-4">
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="font-bold">Quarterly strategy audits</span>
+</div>
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="font-bold">One-on-one leadership mentorship</span>
+</div>
+<div class="flex items-center gap-3 text-secondary">
+<span class="material-symbols-outlined">check_circle</span>
+<span class="font-bold">Custom research monographs</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+<!-- Package 1 -->
+<div class="bg-surface-container-highest p-10 rounded-xl flex flex-col h-full">
+<h3 class="text-2xl font-headline mb-4">The Deep Dive</h3>
+<p class="text-on-surface-variant mb-8 flex-grow">A single, intensive 90-minute session to untangle a specific strategic bottleneck. Best for immediate clarity.</p>
+<div class="pt-6 border-t border-outline-variant/20">
+<div class="text-3xl font-headline text-primary mb-6">$850 <span class="text-sm font-body text-on-surface-variant">/ session</span></div>
+<button class="w-full py-4 bg-secondary text-on-secondary rounded-lg font-bold hover:opacity-90 transition-opacity">Book a Call</button>
+</div>
+</div>
+<!-- Package 2 -->
+<div class="bg-primary-container p-10 rounded-xl flex flex-col h-full text-on-primary-container">
+<h3 class="text-2xl font-headline mb-4">The Retainer</h3>
+<p class="opacity-90 mb-8 flex-grow">Ongoing partnership for transformative leadership. Bi-weekly sessions plus asynchronous advisory support.</p>
+<div class="pt-6 border-t border-on-primary-container/20">
+<div class="text-3xl font-headline mb-6">Custom <span class="text-sm font-body opacity-80">/ monthly</span></div>
+<button class="w-full py-4 bg-on-primary-container text-primary-container rounded-lg font-bold hover:bg-surface transition-colors">Inquire Now</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="bg-surface-container-highest/30 py-24 px-8 overflow-hidden">
+<div class="max-w-7xl mx-auto">
+<div class="flex flex-col lg:flex-row items-center gap-20">
+<div class="w-full lg:w-1/2 relative">
+<div class="aspect-square rounded-2xl overflow-hidden grayscale contrast-125">
+<img class="w-full h-full object-cover" data-alt="Professional headshot of a thoughtful middle-aged man in a dark turtleneck against a neutral studio background, dramatic soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrn-YM4YU7FDvyG56JuMRCWsYACG4e4Vuvb0oHeAFejyWaJO8BUj3QZ7o7SmB4np97S1RqVz-6IWmSJu73pFsZe1IEbFNmTabR3XrgEl3H570DHA8hHf2H_P7YR7jhKB8Magw3hIwXByUznpvSI7K2U8hNxfoXpUj7ImJmCnpRlaV8Xmfq9iRB33lAUV0nuX3uSAzJxAZ5syoTvviaU0cyLWPrKq66O4mt4qwOlA6DpYoUTOFb46DjCR73AEf6hYzPAXWO6SChFOs7"/>
+</div>
+<div class="absolute -bottom-6 -right-6 bg-primary text-on-primary p-8 rounded-lg shadow-xl max-w-xs hidden md:block">
+<p class="font-headline text-xl italic leading-snug">"Architecture is not just in buildings, but in the thoughts we choose to occupy."</p>
+</div>
+</div>
+<div class="w-full lg:w-1/2">
+<h2 class="text-4xl md:text-5xl font-headline mb-8">Meet the <span class="italic text-primary">Curator</span></h2>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>For two decades, I have operated at the intersection of classical philosophy and modern corporate strategy. My work is dedicated to the preservation of nuance in an increasingly binary world.</p>
+<p>As the author of four international bestsellers and an advisor to Fortune 500 executives, I believe that the highest form of leadership is rooted in intellectual humility and rigorous inquiry.</p>
+<p>Currently residing in the Swiss Alps, I divide my time between private consulting and the stewardship of The Archive.</p>
+</div>
+<div class="mt-10 flex gap-6">
+<a class="text-on-surface hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">share</span></a>
+<a class="text-on-surface hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+<a class="text-on-surface hover:text-primary transition-colors" href="#"><span class="material-symbols-outlined">article</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-24 px-8 max-w-7xl mx-auto">
+<h2 class="text-center text-4xl font-headline mb-16">Voices from the <span class="italic">Archive</span></h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<blockquote class="relative">
+<span class="text-8xl text-outline-variant/30 font-serif absolute -top-10 -left-4">"</span>
+<p class="text-lg text-on-surface font-body italic mb-8 relative z-10 leading-relaxed">
+                        "The consulting sessions provided a framework for my organization that we hadn't found in years of traditional strategy meetings. Truly transformative."
+                    </p>
+<cite class="flex items-center gap-4 not-italic">
+<div class="w-12 h-12 rounded-full bg-surface-container"></div>
+<div>
+<div class="font-bold text-on-surface">Elena Rodriguez</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">CEO, Novus Global</div>
+</div>
+</cite>
+</blockquote>
+<blockquote class="relative">
+<span class="text-8xl text-outline-variant/30 font-serif absolute -top-10 -left-4">"</span>
+<p class="text-lg text-on-surface font-body italic mb-8 relative z-10 leading-relaxed">
+                        "Rarely do you find a thinker who can bridge the gap between ancient wisdom and the brutal realities of modern technology so seamlessly."
+                    </p>
+<cite class="flex items-center gap-4 not-italic">
+<div class="w-12 h-12 rounded-full bg-surface-container"></div>
+<div>
+<div class="font-bold text-on-surface">Dr. Marcus Thorne</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Oxford University</div>
+</div>
+</cite>
+</blockquote>
+<blockquote class="relative">
+<span class="text-8xl text-outline-variant/30 font-serif absolute -top-10 -left-4">"</span>
+<p class="text-lg text-on-surface font-body italic mb-8 relative z-10 leading-relaxed">
+                        "The Silent Architect didn't just change how I work; it changed how I see the world. It is the most important book on my shelf."
+                    </p>
+<cite class="flex items-center gap-4 not-italic">
+<div class="w-12 h-12 rounded-full bg-surface-container"></div>
+<div>
+<div class="font-bold text-on-surface">Sarah Jenkins</div>
+<div class="text-xs text-on-surface-variant uppercase tracking-widest">Architectural Digest</div>
+</div>
+</cite>
+</blockquote>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section class="mb-24 px-8 max-w-5xl mx-auto">
+<div class="bg-on-surface text-surface rounded-2xl p-12 md:p-20 text-center relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<h2 class="text-4xl md:text-5xl font-headline mb-6 relative z-10">Join the <span class="italic text-primary-fixed-dim">Intellectual Circle</span></h2>
+<p class="text-surface-variant text-lg mb-10 max-w-xl mx-auto opacity-80 relative z-10">Monthly essays, exclusive book previews, and priority access to consulting slots delivered to your inbox.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto relative z-10">
+<input class="flex-grow bg-surface/10 border-b border-surface/30 text-surface placeholder:text-surface/50 focus:border-primary-fixed-dim focus:ring-0 px-4 py-3 transition-all outline-none" placeholder="Your email address" type="email"/>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-lg font-bold hover:bg-primary-container transition-colors" type="submit">Subscribe</button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#f6f3f2] dark:bg-[#1b1c1c] w-full py-12 px-8 font-['Manrope'] text-sm tracking-wide">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 max-w-7xl mx-auto">
+<div class="text-lg font-serif italic text-[#1b1c1c] dark:text-[#fcf9f8]">The Archive</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-[#1b1c1c]/60 dark:text-[#e4e2e1]/60 hover:text-[#a03f28] transition-colors focus:outline-none focus:ring-2 focus:ring-[#a03f28]" href="#">Privacy Policy</a>
+<a class="text-[#1b1c1c]/60 dark:text-[#e4e2e1]/60 hover:text-[#a03f28] transition-colors focus:outline-none focus:ring-2 focus:ring-[#a03f28]" href="#">Terms of Service</a>
+<a class="text-[#1b1c1c]/60 dark:text-[#e4e2e1]/60 hover:text-[#a03f28] transition-colors focus:outline-none focus:ring-2 focus:ring-[#a03f28]" href="#">Press Inquiries</a>
+<a class="text-[#1b1c1c]/60 dark:text-[#e4e2e1]/60 hover:text-[#a03f28] transition-colors focus:outline-none focus:ring-2 focus:ring-[#a03f28]" href="#">Contact</a>
+</div>
+<p class="text-[#1b1c1c]/40 dark:text-[#e4e2e1]/40">© 2024 The Modern Intellectual. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
